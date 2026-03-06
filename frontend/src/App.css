@@ -1,0 +1,63 @@
+/* #1: Heading Section - Dark Navy to avoid being "washed out"  */
+.header-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #003366; 
+  color: white; 
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.header-section h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.header-section p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  opacity: 0.9; 
+}
+
+/* #3: The List Container - Using Flexbox to show all teams  */
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* #2: Individual Team Card - Showing School, Mascot, and Location [cite: 8, 9, 10, 11] */
+.team-card {
+  background-color: white;
+  border: 2px solid #2c3e50;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 320px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Adds a nice interactive feel */
+.team-card:hover {
+  transform: translateY(-5px);
+  border-color: #2980b9;
+}
+
+.team-card h2 {
+  margin-top: 0;
+  color: #2980b9;
+  font-size: 1.5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.team-card p {
+  margin: 8px 0;
+  font-size: 1.05rem;
+  color: #34495e;
+}
